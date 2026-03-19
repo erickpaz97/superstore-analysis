@@ -4,7 +4,7 @@
 
 This project analyzes a retail sales dataset to identify key factors affecting revenue and profitability. The analysis focuses on sales trends over time, category performance, and the impact of discount strategies on profit.
 
-##Dataset 
+## Dataset 
 
 Dataset obtained from Kaggle.
 
